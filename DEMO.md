@@ -7,10 +7,10 @@ top of the home page.
 
 ## 0. Setup before the talk (5 min)
 
-- Open the WordPress site: the Playground link in [`wordpress/README.md`](wordpress/README.md).
+- Open the WordPress site: **[Playground link](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/moncapitaine/lemoni-cafe/main/wordpress/blueprint.json)**.
   Wait until the café page shows (about 30 seconds). Click through the Elementor wizard once
   (see step 1) and check that the editor opens, so it doesn't eat stage time.
-- Open the live Astro site (GitHub Pages URL in the repository's About box) in a second tab.
+- Open the live Astro site in a second tab: https://moncapitaine.github.io/lemoni-cafe/
 - Open this repository in a third tab, and Claude Code in a terminal inside a clone.
 
 ## 1. The old way: WordPress + Elementor (about 4 min)

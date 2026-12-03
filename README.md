@@ -1,5 +1,7 @@
 # Kafeneio Lemoni
 
+**Live:** https://moncapitaine.github.io/lemoni-cafe/ · **WordPress before:** [open in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/moncapitaine/lemoni-cafe/main/wordpress/blueprint.json)
+
 Website of a fictional café in Paphos, used to show how a WordPress + Elementor site can be
 taken over into a repository and maintained with AI from then on.
 
