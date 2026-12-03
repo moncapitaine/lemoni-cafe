@@ -13,6 +13,11 @@ import { frontmatter as page } from '../content/home.md';
     <meta name="description" content={page.description} />
   </head>
   <body>
+    {page.notice && (
+      <aside class="notice">
+        <div class="wrap"><strong>{page.notice.heading}:</strong> {page.notice.text}</div>
+      </aside>
+    )}
     <header class="site-header">
       <div class="wrap"><a href={import.meta.env.BASE_URL}>{page.title}</a></div>
     </header>
@@ -62,6 +67,7 @@ import { frontmatter as page } from '../content/home.md';
 </html>
 
 <style>
+  .notice { background: var(--lemon); color: var(--ink); text-align: center; font-size: 16px; padding: 10px 0; }
   .site-header { background: var(--white); padding: 18px 0; }
   .site-header a { font-family: var(--font-body); font-size: 28px; color: var(--olive); text-decoration: none; font-weight: 600; }
 

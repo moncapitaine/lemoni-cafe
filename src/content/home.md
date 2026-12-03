@@ -5,6 +5,11 @@
 title: Kafeneio Lemoni
 description: Café & bakery in Paphos old town
 
+notice:
+  # Shown as a bar above the header. Remove this block after 2 January.
+  heading: Christmas opening hours
+  text: 24 Dec 07:00–13:00 · 25–26 Dec closed · 31 Dec 07:00–15:00 · 1 Jan closed
+
 hero:
   kicker: Café & Bakery · Paphos Old Town
   heading: Kafeneio Lemoni
