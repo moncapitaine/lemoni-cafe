@@ -52,7 +52,7 @@ but now it reads like a document. Then `src/styles/theme.css`: six brand colours
    header, card inside the hero, a line in the opening-hours section), using the colours in
    `theme.css`. Pick one, paste its link into the issue.
 3. **Implement.** Comment on the issue: `@claude please implement the chosen variant`.
-   (Or in Claude Code: "implement issue #1".) Claude opens a branch and a pull request.
+   (Or in Claude Code: "implement issue #2"; a stand-by pull request #1 exists as fallback.) Claude opens a branch and a pull request.
 4. **Review.** In the pull request: the plain-words summary, the screenshot, and the diff.
    Point out that the hours live in `home.md` and the colour comes from `theme.css`, so the
    brand can't drift. Optional: comment `@codex review` for a second opinion from another AI.
