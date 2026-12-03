@@ -1,0 +1,95 @@
+---
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/playfair-display/700.css';
+import '../styles/theme.css';
+import { frontmatter as page } from '../content/home.md';
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page.title} · {page.description}</title>
+    <meta name="description" content={page.description} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap"><a href={import.meta.env.BASE_URL}>{page.title}</a></div>
+    </header>
+
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">{page.hero.kicker}</p>
+        <h1>{page.hero.heading}</h1>
+        <p class="lead">{page.hero.text}</p>
+        <a class="button" href={page.hero.button.link}>{page.hero.button.label}</a>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="wrap narrow">
+        <h2>{page.about.heading}</h2>
+        <p>{page.about.text}</p>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="wrap columns three">
+        {page.menu.map((group) => (
+          <div>
+            <h2>{group.heading}</h2>
+            <p>{group.items.join(' · ')}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="info" id="contact">
+      <div class="wrap columns two">
+        {[page.hours, page.contact].map((block) => (
+          <div>
+            <h2>{block.heading}</h2>
+            <p>{block.lines.map((line, i) => <>{i > 0 && <br />}{line}</>)}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap">{page.footer}</div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header { background: var(--white); padding: 18px 0; }
+  .site-header a { font-family: var(--font-body); font-size: 28px; color: var(--olive); text-decoration: none; font-weight: 600; }
+
+  .hero { background: var(--olive); color: var(--cream); text-align: center; padding: 130px 0; }
+  .kicker { color: var(--lemon); font-size: 14px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .hero h1 { font-size: clamp(40px, 8vw, 64px); }
+  .lead { font-size: 20px; max-width: 760px; margin: 0 auto 1.5em; }
+  .button {
+    display: inline-block; background: var(--lemon); color: var(--ink);
+    font-weight: 600; font-size: 17px; padding: 16px 36px; border-radius: 999px; text-decoration: none;
+  }
+  .button:hover { filter: brightness(1.05); }
+
+  .about { background: var(--cream); text-align: center; padding: 90px 0; }
+  .about h2 { font-size: 38px; }
+  .narrow { max-width: 760px; }
+
+  .menu { background: var(--white); text-align: center; padding: 90px 0; }
+  .menu h2 { font-size: 26px; color: var(--olive); }
+  .menu p { font-size: 16px; }
+
+  .info { background: var(--terra); color: var(--cream); padding: 70px 0; }
+  .info h2 { font-size: 28px; }
+
+  .columns { display: grid; gap: 40px; }
+  .columns.three { grid-template-columns: repeat(3, 1fr); }
+  .columns.two { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 720px) { .columns.three, .columns.two { grid-template-columns: 1fr; } }
+
+  .site-footer { background: var(--ink); color: var(--cream); text-align: center; font-size: 13px; padding: 24px 0; }
+</style>

@@ -1,0 +1,26 @@
+name: Website change
+description: Something on the website should look or read differently
+labels: [website]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What bothers you, or what do you want?
+      description: Plain words are fine. Claude turns this into a precise task.
+      placeholder: "Example: For Christmas we have different opening hours, guests should see them right away."
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where on the site?
+      placeholder: "Example: top of the home page"
+  - type: textarea
+    id: done
+    attributes:
+      label: When is it done?
+      description: How you will check it. Leave empty and Claude suggests it.
+  - type: input
+    id: design
+    attributes:
+      label: Link to the chosen design (artboard), if there is one
