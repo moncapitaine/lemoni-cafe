@@ -29,7 +29,7 @@ Points to make while doing it:
 
 ## 2. The takeover (about 3 min, show the result, don't run it live)
 
-What was done to create this repository, as one prompt to Claude Code:
+How to ask Claude Code for a takeover like this one:
 
 > Here is a WordPress site built with Elementor. Rebuild it as an Astro site: same content,
 > same colours and fonts, one content file the owner can edit, a theme file with the brand
