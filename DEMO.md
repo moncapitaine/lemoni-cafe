@@ -8,13 +8,17 @@ top of the home page.
 ## 0. Setup before the talk (5 min)
 
 - Open the WordPress site: the Playground link in [`wordpress/README.md`](wordpress/README.md).
-  Wait until the café page shows (about 30 seconds).
+  Wait until the café page shows (about 30 seconds). Click through the Elementor wizard once
+  (see step 1) and check that the editor opens, so it doesn't eat stage time.
 - Open the live Astro site (GitHub Pages URL in the repository's About box) in a second tab.
 - Open this repository in a third tab, and Claude Code in a terminal inside a clone.
 
 ## 1. The old way: WordPress + Elementor (about 4 min)
 
-1. Click **Edit with Elementor** in the admin bar.
+1. Click **Edit with Elementor** in the admin bar. The first time, Elementor shows its own
+   setup wizard ("Get connected", then a Pro upsell): click **Skip for now**, then **Skip**,
+   then open **Edit with Elementor** again. Worth a remark: the page builder wants an account
+   and sells you Pro before you have changed a word.
 2. Drag a new section above the hero, add a Text Editor widget, type the hours, pick a colour.
 3. Click **Update**. It is live.
 
