@@ -13,6 +13,20 @@ hero:
     label: See our menu
     link: "#menu"
 
+christmas:
+  heading: Christmas opening hours
+  # The card disappears from builds after this date.
+  until: 2027-01-02
+  days:
+    - date: 24 Dec
+      hours: 07:00–13:00
+    - date: 25–26 Dec
+      hours: closed
+    - date: 31 Dec
+      hours: 07:00–15:00
+    - date: 1 Jan
+      hours: closed
+
 about:
   heading: Since 1987, one family, one oven
   text: >-
